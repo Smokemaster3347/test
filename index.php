@@ -1,6 +1,7 @@
 <?php
 declare(strict_types = 1);
 $action = $_GET['action'] ?? null; 
+require_once("debug.php");
 // if(isset($_GET['action'])){
 //     $action = $_GET['action'];
 // } else {
