@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biuro turystyczne</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <nav>
+        <input  type="button"onclick="uczestnik()" value="Uczestnik" id="przycisk">
+        <input type="button"onclick="rezerwacja()" value="Rezerwacja" id="przycisk2">
+    </nav>
+   <section id="pierwszy">
+<h2>Dane Klienta</h2>	                
+<img src="osoba.png" alt="Klient"><br>
+<label for="imie">Imie</label>
+<input type="text" disabled  id="imie" name="imie"><br>
+<label for="nazwisko">Nazwisko</label>
+<input type="text" id="nazwisko" name="nazwisko">
+<p><a href="wycieczki.html">Do strony glowne</a></p>
+ </section>
+	<section id="drugi">
+<h2>Dane rezerwacji</h2>
+<span id="lewo" onclick="zmienWLewo()">«</span>
+<img src="1.jpg" alt="wycieczka">
+<span id="prawo" onclick="zmienWPrawo()">»</span>
+<h4>Barcelona</h4>
+<label for="liczba">Liczba osob</label>
+<input type="number" min="1" max="4" id="liczba" name="liczba"><br>
+<label for="miejsce">Miejsce wylotu:</label>
+<select name="miejsce" id="miejsce">
+<option value="Warszawa">Warszawa</option>
+<option value="Kraków">Kraków</option>
+<option value=" Wrocław">Wrocław</option>
+</select><br>
+Śniadania<input type="radio" name="1" id="1">
+Śniadania i obiadokolacje<input type="radio" name="2" id="2">
+All inclusive<input type="radio" name="3" id="3"><br>
+<input  type="button"onclick="cena()" value="Sprawdz cene" id="cena">
+
+
+
+
+
+
+
+
+    <script>
+        function uczestnik() {
+            let przycisk=document.getElementById('przycisk')
+            przycisk.style.backgroundColor='DodgerBlue'
+            przycisk2.style.backgroundColor='SkyBlue'
+            
+        }
+        function rezerwacja() {
+            let przycisk2=document.getElementById('przycisk2')
+            przycisk.style.backgroundColor='SkyBlue'
+            przycisk2.style.backgroundColor='DodgerBlue'
+        }
+        function zmienWLewo(){
+            for (let index = 0; index < array.length; index++) {
+                const element = array[index];
+                
+            }
+        }
+    </script>
+</body>
+</html>
